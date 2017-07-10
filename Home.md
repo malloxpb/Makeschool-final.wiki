@@ -1,4 +1,3 @@
-Welcome to the Makeschool-final wiki!
 ## Table of Contents
   * [App Design](#app-design)
     * [Objective](#objective)
