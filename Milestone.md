@@ -59,13 +59,15 @@ _finishing a usable build_
 
 #### Week 4
   * [goals for the week, should be finishing all core features]
-  * Monday - Tuesday:
-    * Make the check box in the Water reminder view controller so that the user can confirm that he/she has watered the tree
-    * Push the notification if the User has not checked the checkbox after a few hours of the expected schedule
-    * Prepare for the streak system, which will give user points if the user has taken care of the tree properly in a week
-  * Wednesday to the end of the week
-    * Init the Reward View Controller
-    * Create a round box show user's Facebook profile picture and name
+  * Monday:
+    * Make the check box in the Water reminder view controller so that the user can confirm that he/she has watered the tree (3 hours)
+    * Push the notification if the User has not checked the checkbox after a few hours of the expected schedule (3 hours)
+  * Tuesday:
+    * Prepare for the streak system, which will give user points if the user has taken care of the tree properly in a week (4 hours)
+    * Init the Reward View Controller (2 hours)
+  * Wednesday
+    * Create a round box show user's Facebook profile picture and name (6 hours)
+  * Thursday and Friday
     * Create a tree in the view controller that shows the streak, lock all of them until the user unlock it by gaining rewards throughout the tree planting process [2 days for this task, thursday and friday]
 
 
