@@ -79,13 +79,15 @@ _finishing a usable build_
 _starting the polish_
   * [goals for the week]
   * Monday:
-    * Check for all the core functionalities such as tree view controller and the facebook sharing part
-    * Test the app for all day (6 hours)
+    * Check for all the core functionalities such as tree view controller and the Facebook sharing part
+    * Test the app 
+    * Add app screenshots
+    * Build the documentation
   * Tuesday
     * Polish the app if there is any flawed part (5 hours)
     * Check one last time and submit (1 hour)
   * Wednesday:
-    * Design the documentation (6 hours)
+    * Update the documentation if possible (6 hours)
   * Thursday:
     * Test the app before demo day
   * Friday:
