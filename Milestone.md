@@ -64,16 +64,15 @@ _finishing a usable build_
 #### Week 4
   * [goals for the week, should be finishing all core features]
   * Monday:
-    * Create a round box show user's Facebook profile picture and name (6 hours)
-  * Tuesday:
     * Create a tree in the view controller that shows the streak, lock all of them until the user unlock it by gaining rewards throughout the tree planting process 
-  * Wednesday
-    * Implement the Facebook sharing functionality for the rewards that user has achieved (6 hours)
-  * Thursday
-    * Ask user for the permission to share the post on their Facebook (6 hours)
-  * Friday
-    * Ask user for the permission to share the post on their Facebook (6 hours)
-
+  * Tuesday:
+    * Push the notification if the user hasn't water the tree for days
+  * Wednesday:
+    * Build the stages for the tree, describe the condition of the tree throughout the stages
+  * Thursday:
+    * Polish the UI
+  * Friday:
+    * The reward tree should be hosted on firebase.
 
 #### Week 5
 _starting the polish_
